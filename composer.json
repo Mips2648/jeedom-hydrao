@@ -18,7 +18,7 @@
     },
     "require": {
         "mips/hydrao-api": "~0.1",
-        "mips/jeedom-tools": "^2.0"
+        "mips/jeedom-tools": "^3.1"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.5"
